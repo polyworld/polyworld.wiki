@@ -16,7 +16,7 @@ QMake version 2.01a
 Using Qt version 4.8.6 in /Library/Frameworks
 ```
 
-If the quake command is not found, or if it doesn't report it's using Qt version 4.8.6, try `/Developer/Tools/Qt/qmake --version`.
+If the qmake command is not found, or if it doesn't report it's using Qt version 4.8.6, try `/Developer/Tools/Qt/qmake --version`.
 
 ## Install GSL
 Install the GNU Scientific Library, which can be found at [http://www.gnu.org/software/gsl](http://www.gnu.org/software/gsl/).
