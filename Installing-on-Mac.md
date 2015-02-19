@@ -8,13 +8,15 @@ clang: error: no input files
 If they aren't installed, then the `clang++` command should automagically initiate the installation for you.
 
 ## Install Qt
-Install the latest Qt binaries and headers (5.4 is the latest as of this writing). A user-friendly installer for the open source version should be available at [http://www.qt.io/download-open-source](http://www.qt.io/download-open-source).
+The latest version of Qt has some known issues, so it is recommended that you install version 4.8.6, which can be obtained from [https://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg](https://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg). Once you have downloaded the dmg, simply open it from the download manager and then double-click the file within it named `Qt.mpkg`.
 
-In a perfect world, `qmake` will now be on your PATH, which you can verify on the terminal. In my case, after I used the installer it was necessary for me to add the following to my `~/.bash_profile`:
+Once the installation is complete, open a terminal and verify that typing `qmake --version` produces output like the following:
 ```
-export PATH=$PATH:~/Qt/5.4/clang_64/bin
+QMake version 2.01a
+Using Qt version 4.8.6 in /Library/Frameworks
 ```
-At the very least, you'll need to replace `~/Qt` with the directory you installed to, and `5.4` with the version you installed.
+
+If the quake command is not found, or if it doesn't report it's using Qt version 4.8.6, try `/Developer/Tools/Qt/qmake --version`.
 
 ## Install GSL
 Install the GNU Scientific Library, which can be found at [http://www.gnu.org/software/gsl](http://www.gnu.org/software/gsl/).
@@ -26,3 +28,6 @@ curl ftp://ftp.gnu.org/gnu/gsl/gsl-latest.tar.gz > gsl.tgz
 tar xf gsl.tgz && cd gsl-*
 ./configure && make && sudo make install
 ```
+
+# Perform POSIX Install Procedure
+The OSX-specific install is now complete, so proceed to the (POSIX installation procedure)[./installing-on-POSIX.html].
