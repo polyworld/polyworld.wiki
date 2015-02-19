@@ -30,4 +30,4 @@ tar xf gsl.tgz && cd gsl-*
 ```
 
 # Perform POSIX Install Procedure
-The OSX-specific install is now complete, so proceed to the (POSIX installation procedure)[./installing-on-POSIX.html].
+The OSX-specific install is now complete, so proceed to the [POSIX installation procedure](https://github.com/polyworld/polyworld/wiki/Installing-on-POSIX).
