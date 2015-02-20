@@ -49,6 +49,9 @@ Now compile the source:
 make
 ```
 
+## Build Errors
+If you get build errors, first make sure you've properly installed the dependencies for your OS (e.g. GSL and Qt). It's also possible that the incorrect compiler or Qt is being used. You can use the `configure` script's `--cxx` and `--qmake` options to explicitly point to the correct versions of your compiler and qmake.
+
 # Run a simple experiment
 You should now be able to run a simple experiment with the following command:
 ```
