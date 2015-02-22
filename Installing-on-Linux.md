@@ -11,4 +11,4 @@ The exact install steps will vary between distros, but the following should work
 sudo apt-get install git g++ mesa-common-dev libqt4-dev libgsl0-dev libgsl0-dbg
 ```
 
-Once you have installed these dependencies, please proceed to the general [POSIX installation](https://github.com/polyworld/polyworld/wiki/Installing-on-POSIX).
+Once you have installed these dependencies, please proceed to the general [POSIX installation](./Installing-on-POSIX).
