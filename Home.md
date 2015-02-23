@@ -16,4 +16,4 @@ The most current documentation can be found on the wiki of the official reposito
 
 ## Wiki Management
 
-* [Using a Local Wiki](./Using-a-Local-Wiki-Snapshot)
+* [Using a Local Wiki Snapshot](./Using-a-Local-Wiki-Snapshot)
