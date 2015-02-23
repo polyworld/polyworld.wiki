@@ -1,6 +1,12 @@
 # Markdown Contents
 A snapshot of the wiki contents is contained within your local repository at `docs/wiki/md/*.md`, where the content is in the form of Github Flavored Markdown (GFM). The GFM format is plaintext, so it can be viewed from within any text editor. If you do use a text editor to view the GFM, you'll probably want to enable line wrapping.
 
+# Downloading Current Wiki
+If you'd like your local snapshot to be up-to-date with the online wiki, issue the following command from within your polyworld directory:
+```
+./scripts/wiki/download
+```
+
 # Viewing as HTML
 The GFM files can be converted into HTML and viewed from your browser. The conversion process relies on Github servers, so it requires internet connectivity. Once the conversion is complete, though, you can view the HTML from your browser without an internet connection.
 
@@ -21,7 +27,7 @@ The `flavor` converter requires ruby and the `json` gem. Ruby should already be 
 sudo gem install json
 ```
 
-## Converting GFM to HTML
+## Convert GFM to HTML
 *The remaining instructions assume that you have installed Polyworld to the directory `/home/fred/polyworld`. You'll need to change the commands to use the correct directory name.*
 
 Move into the Polyworld directory:
@@ -41,3 +47,4 @@ You should now be able to enter a URL similar to the following in your web brows
 ```
 file:///home/fred/polyworld/docs/wiki/html/Home
 ```
+
