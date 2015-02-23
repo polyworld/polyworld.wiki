@@ -10,6 +10,10 @@ The most current documentation can be found on the wiki of the official reposito
 * [Installing on Mac](./Installing-on-Mac)
 * [Installing on POSIX](./Installing-on-POSIX)
 
+## Project Information
+
+* [Releases](./Releases)
+
 ## Wiki Management
 
 * [Using a Local Wiki](./Using-a-Local-Wiki-Snapshot)
