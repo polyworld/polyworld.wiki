@@ -10,13 +10,13 @@ The `flavor` converter requires ruby, ruby development files, and the `json` gem
 sudo apt-get install ruby ruby-dev
 ```
 
-## Install Converter (Mac)
-The `flavor` converter requires ruby and the `json` gem. Ruby should already be installed on your system, but you may need to install the `json` gem via:
+Next, install the `json` gem:
 ```
 sudo gem install json
 ```
 
-Next, install the `json` gem:
+## Install Converter (Mac)
+The `flavor` converter requires ruby and the `json` gem. Ruby should already be installed on your system, but you may need to install the `json` gem via:
 ```
 sudo gem install json
 ```
